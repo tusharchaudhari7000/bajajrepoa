@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
 
 public class MyController {
 
@@ -18,6 +19,10 @@ public class MyController {
 		
 		
 	}
-	
+	@PostMapping("/sec")
+	public String retStra()
+	{
+		return "Post method of service";
+	}
 	
 }
