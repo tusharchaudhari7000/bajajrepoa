@@ -22,7 +22,7 @@ public class MyController {
 	@PostMapping("/sec")
 	public String retStra()
 	{
-		return "Post method of service";
+		return "Post method of service running";
 	}
 	
 }
